@@ -81,7 +81,7 @@ I believe in continuous learning, practical experience and growing one step at a
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/madhutamil0032-droid/madhutamil0032-droid/output/snake.svg" alt="GitHub contribution snake animation" />
+<img src="https://raw.githubusercontent.com/madhutamil0032-droid/madhutamil0032-droid/output/snake.svg" width="100%" />
 
 </div>
 
