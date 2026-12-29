@@ -69,13 +69,16 @@ I believe in continuous learning, practical experience and growing one step at a
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=madhutamil0032-droid&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=madhutamil0032-droid&theme=tokyonight" width="100%" />
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=madhutamil0032-droid&theme=tokyonight&hide_border=true&border_radius=12" />
+<br/>
 
-<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhutamil0032-droid&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=madhutamil0032-droid&theme=tokyonight" height="170" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=madhutamil0032-droid&theme=tokyonight" height="170" />
 
 </div>
+
 
 ## 🐍 Contribution Journey
 
